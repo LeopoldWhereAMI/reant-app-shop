@@ -12,6 +12,23 @@ The application includes user registration and authentication, a persistent shop
 
 This is an educational project and is not intended for commercial operation. Balance top-ups are simulated and are not connected to a real payment provider.
 
+## Screenshots
+
+### Main Page
+![Main Page](./screenshots/main.png)
+
+### Catalog
+![Catalog](./screenshots/catalog.png)
+
+### Product Details
+![Product Details](./screenshots/tool-page.png)
+
+### Shopping Cart
+![Shopping Cart](./screenshots/cart.png)
+
+### Order History & Wallet
+![Order History & Wallet](./screenshots/orders-wallet.png)
+
 ## Features
 
 ### Catalog
